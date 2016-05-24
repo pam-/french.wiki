@@ -1,7 +1,7 @@
 # Le Présent de l'indicatif
 
 ### 😕 Qu'est ce que c'est?
-Le présent de l'indicatif est un temps utilisé dans les situations suivantes: 
+Le **présent de l'indicatif** est un temps utilisé dans les situations suivantes: 
 - pendant une action qui se déroule au moment où on en parle
   
     ```
@@ -21,9 +21,9 @@ Le présent de l'indicatif est un temps utilisé dans les situations suivantes:
 
 ### ✨ Les Terminaisons
 
-Il y'a 3 groupes de verbes en Français. Le groupe est déterminé par la fin du verbe à l'infinitif, et chaque terminaison change selon la personne et le temps. Dans notre cas, le temps est le présent.
+Il y'a **3 groupes** de verbes en Français. Le groupe est déterminé par la fin du verbe à l'infinitif, et chaque terminaison change selon la personne et le temps. Dans notre cas, le temps est le présent.
 
-- 1er Groupe: `-er (manger)`
+#### 1er Groupe: `-er (manger)`
 
   ```
     Je mange
@@ -34,7 +34,7 @@ Il y'a 3 groupes de verbes en Français. Le groupe est déterminé par la fin du
     Ils/Elles mangent
   ```
 
-- 2ème Groupe: `-ir (finir)`
+#### 2ème Groupe: `-ir (finir)`
 
   ```
     Je finis
@@ -45,7 +45,7 @@ Il y'a 3 groupes de verbes en Français. Le groupe est déterminé par la fin du
     Ils/Elles finissent
   ```
 
-- 3ème Groupe: `-oir (vouloir, pouvoir, valoir), -dre (prendre), -re (mettre)`
+#### 3ème Groupe: `-oir (vouloir, pouvoir, valoir), -dre (prendre), -re (mettre)`
 
   ```
 - vouloir
@@ -92,7 +92,9 @@ Il y'a 3 groupes de verbes en Français. Le groupe est déterminé par la fin du
     Ils/Elles mettent 
   ```
 
-En dehors de ces groupes, il y'a les auxiliaires: `être` et `avoir`. Ces verbes sont irréguliers, et utilisés dans les temps composés comme le `passé composé`. 
+#### Les auxiliaires:
+
+En dehors de ces groupes, il y'a les **auxiliaires**: `être` et `avoir`. Ces verbes sont irréguliers, et utilisés dans les temps composés comme le `passé composé`. 
 
   ```
 - être
