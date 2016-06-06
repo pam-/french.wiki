@@ -1,6 +1,9 @@
 Read the Bescherelle on Passé Composé, Then Fill in the Blanks 💃
 
 Avoir
+
+
+  ``` 
 1. Elle (manger) ............................................................ tous mes sandwiches !
 2. Où est-ce que vous (mettre) ............................................................ mon dictionnaire ?
 3. Ils (dîner) .................................................. avec le directeur et sa femme.
@@ -10,8 +13,11 @@ Avoir
 7. Vous (prendre) .................................................. un taxi ?
 8. Nous (demander) .................................................. notre chemin à une charmante
 jeune fille.
+```
 
 Être
+
+  ```
 1. Je (aller) ............................................................ au restaurant avec Sophie hier soir.
 2. Nous (venir) .................................................. avec Paul et Martine.
 3. Elles (aller) .................................................. faire les courses à Wanchai.
@@ -20,10 +26,11 @@ jeune fille.
 6. Elle (tomber) .................................................. de vélo.
 7. Ils (arriver) .................................................. à l'aéroport à deux heures de l'aprèsmidi.
 8. Ils (passer) .................................................. en Italie par le tunnel du Mont-Blanc.
-
-
+```
 
 ÊTRE ET AVOIR
+
+  ```
 1. Il (retourner) .................................................. chez lui parce qu'il (oublier)
 .................................................. ses livres.
 2. Elle (naître) .................................................. à Shanghaï il y a 45 ans.
@@ -36,3 +43,4 @@ jeune fille.
 .....................................................
 9. Il (répéter) .................................................... toute la leçon sans faire d'erreur.
 10. Vous (partir) .................................................... quel jour ?
+```
