@@ -22,7 +22,7 @@ Ce temps est utilisé pour décrire une action passée et achevée.
 
   ```
     Elle s'est enfuie!
-    Ils se méfient....
+    Ils se sont méfiés....
   ```
 
 #### Avoir
