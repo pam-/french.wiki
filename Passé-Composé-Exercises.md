@@ -23,7 +23,7 @@ jeune fille.
 5- You read today's newspaper?
 6- I did all the exercises in the book.
 7- You took a cab?
-8- We asked a charming young lady for directions.
+8- We asked for directions to a charming young girl.
 ```
 
 Être
