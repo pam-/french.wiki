@@ -13,7 +13,7 @@ Il y'a deux types de phrases simples:
 La phrase composée est constituée de **deux** propositions indépendantes, **coordonnées** ou **juxtaposées**, et contient donc deux verbes conjugués.
 
 ### A. Deux propositions coordonnées
-Quand la phrase est composée de deux propositions coordonnées, on utilise une [conjonction de coordination](https://github.com/pam-/french/wiki/CONJONCTIONS-DE-COORDINATIONS/) pour relier les deux propositions.
+Quand la phrase est composée de deux propositions coordonnées, on utilise une [conjonction de coordination](https://github.com/pam-/french/wiki/CONJONCTIONS#les-conjonctions-de-coordinations) pour relier les deux propositions.
 
 `Exemple : Ce plat est appétissant mais je n'ai plus faim.`
 
