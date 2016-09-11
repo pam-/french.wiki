@@ -8,7 +8,7 @@ Exemples :
 ```
 
 # B. Construction du plus-que-parfait
-On conjugue les auxiliaires être ou avoir à l'imparfait de l'indicatif auquel on ajoute le participe passé du verbe à conjuguer.
+On conjugue les auxiliaires `être` ou `avoir` à **l'imparfait de l'indicatif** auquel on ajoute le **participe passé** du `verbe` à conjuguer.
 
 Exemples : 
 ```
